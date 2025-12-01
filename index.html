@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>insta id</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Instagram IDs — Live List</h1>
+      <button id="openAdmin" class="btn-admin">Admin Panel</button>
+    </header>
+    <p class="subtitle">id show case</p>
+
+    <div id="listWrap">
+      <ul id="currentList" class="list"></ul>
+    </div>
+
+    <div id="adminPanel" class="admin-box" style="display:none;">
+      <form id="addForm">
+        <input id="newId" type="text" placeholder="Enter Instagram ID" />
+        <button type="submit" class="add-btn">Add</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
